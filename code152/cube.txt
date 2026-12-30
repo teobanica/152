@@ -1,0 +1,3 @@
+OK: four-point elimination and all three binary linear forms
+OK: cyclotomic weight identities as formal Laurent polynomials
+OK: all 8 binary outputs and odd placements at order 2pq

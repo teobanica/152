@@ -1,0 +1,3 @@
+F210 nonzero coefficients: 96
+Full odd overlap equations reached and passed: 256
+Doubled equation at (105,105): -128

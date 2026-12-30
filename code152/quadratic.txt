@@ -1,0 +1,5 @@
+Standard order 9: both quadratic counts verified.
+Order 6 signed targets verified: 8
+Order 10 signed targets verified: 16
+Order 15 signed targets verified: 32
+Order 35 signed targets verified: 96

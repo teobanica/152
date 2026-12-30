@@ -1,0 +1,33 @@
+Cyclic 2 linear dimension 2
+Cyclic 3 linear dimension 2
+Cyclic 4 linear dimension 4
+Cyclic 6 linear dimension 5
+Cyclic 9 linear dimension 6
+Cyclic 16 linear dimension 14
+Cyclic 27 linear dimension 21
+Cyclic 30 linear dimension 35
+Cyclic 105 linear dimension 147
+Cyclic 210 linear dimension 440
+Z3 x Z3 linear dimension 9
+N 3 modulus 7 algebra 1 maximal abelian 1 center 1
+N 9 modulus 19 algebra 3 maximal abelian 3 center 3
+N 27 modulus 109 algebra 19 maximal abelian 7 center 3
+N 81 modulus 163 algebra 165 maximal abelian 21 center 5
+N 125 modulus 251 algebra 151 maximal abelian 31 center 7
+Dephased N 9 fixed 5 torus 1 local center 1
+Dephased N 27 fixed 7 torus 5 local center 3
+Dephased N 81 fixed 9 torus 18 local center 6
+Dephased N 125 fixed 13 torus 28 local center 12
+N 2 allowed ordered pairs 9
+N 3 allowed ordered pairs 25
+N 4 allowed ordered pairs 64
+N 8 allowed ordered pairs 400
+N 9 allowed ordered pairs 441
+N 16 allowed ordered pairs 2304
+N 25 allowed ordered pairs 4225
+N 27 allowed ordered pairs 6561
+N 32 allowed ordered pairs 12544
+N 49 allowed ordered pairs 17689
+N 64 allowed ordered pairs 65536
+N 81 allowed ordered pairs 88209
+N 125 allowed ordered pairs 180625

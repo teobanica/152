@@ -1,0 +1,5 @@
+p, primitive 840th root, sqrt(2), zeta: 2521 38 1046 269
+96 inputs, nonzero residues 0
+100 inputs, nonzero residues 24
+first output (35, 54) 2271
+Output (35,54) is homogeneous of degree 1 in the extra orbit.
